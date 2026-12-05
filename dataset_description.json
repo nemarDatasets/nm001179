@@ -1,0 +1,20 @@
+{
+  "Name": "Manual, SAE L2 and SAE L3 driving on a test track: EEG, ERP, and self-report data",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Nikol Figalova"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17632/yyndyf8wxb.1",
+      "URL": "https://data.mendeley.com/datasets/yyndyf8wxb/1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://data.mendeley.com/datasets/yyndyf8wxb/1"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
