@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Manual, SAE L2 and SAE L3 driving on a test track: EEG, ERP, and self-report data",
-  "description": "EEG, event-related potential, and self-report data from 30 drivers in a prototype automated vehicle on a test track, covering manual driving, SAE Level 2 and SAE Level 3 automation. Participants performed a passive auditory oddball task with two beep tones and novel environmental sounds while 32-channel EEG was recorded at 1000 Hz. NASA-TLX and Karolinska Sleepiness Scale ratings were collected after each condition.",
-  "methods_description": "32-channel active-electrode EEG (Brain Products) was recorded at 1000 Hz during manual, SAE L2 and SAE L3 driving on a test track. A passive auditory oddball paradigm with two beep tones and novel environmental sounds was presented continuously. The NASA-TLX and Karolinska Sleepiness Scale were administered after each experimental condition.",
+  "description": "EEG, event-related potential, and self-report data from 30 drivers in a prototype automated vehicle on a test track. Participants experienced manual driving, SAE Level 2 and SAE Level 3 automation while a passive auditory oddball task with two beep tones and novel environmental sounds was presented. EEG was recorded with a 32-channel active-electrode cap at 1000 Hz, and NASA-TLX and Karolinska Sleepiness Scale ratings were collected after each condition. This is a BIDS conversion of the original Mendeley Data release.",
+  "methods_description": "Thirty participants drove in a prototype automated vehicle on a test track under manual, SAE L2 and SAE L3 conditions while hearing a passive auditory oddball paradigm. EEG was recorded with a 32-channel active-electrode cap (Brain Products) plus 3 accelerometer channels, sampled at 1000 Hz. NASA-TLX and Karolinska Sleepiness Scale were administered after each condition.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,24 +14,37 @@
       "term": "EEG"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
       "term": "event-related potentials"
     },
     {
       "term": "automated driving"
     },
     {
+      "term": "SAE Level 2"
+    },
+    {
+      "term": "SAE Level 3"
+    },
+    {
       "term": "auditory oddball"
     },
     {
-      "term": "mental workload"
+      "term": "novelty P3"
     },
     {
-      "term": "sleepiness"
+      "term": "cognitive load"
+    },
+    {
+      "term": "NASA-TLX"
+    },
+    {
+      "term": "Karolinska Sleepiness Scale"
+    },
+    {
+      "term": "driver sleepiness"
+    },
+    {
+      "term": "test track"
     }
   ],
   "related_identifiers": [
@@ -48,6 +61,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm001179",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.ijhcs.2023.103169",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -69,5 +87,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "cc03c4331bda43726385db5748329ddff491f99d1de70604c39be97df6eb0a50"
+  "source_hash": "0f786b3997d47f7982f97d15b995e89f40e408cf65bf976aeb199400854f5699"
 }
