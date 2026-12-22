@@ -9,12 +9,18 @@
   "SourceDatasets": [
     {
       "DOI": "10.17632/yyndyf8wxb.1",
-      "URL": "https://data.mendeley.com/datasets/yyndyf8wxb/1"
+      "URL": "https://data.mendeley.com/datasets/yyndyf8wxb/1",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
-    "https://data.mendeley.com/datasets/yyndyf8wxb/1"
+    "https://data.mendeley.com/datasets/yyndyf8wxb/1",
+    "https://arxiv.org/abs/2306.08477",
+    "https://doi.org/10.1016/j.ijhcs.2023.103169"
   ],
-  "Version": "1.0.2",
+  "EthicsApprovals": [
+    "Informed consent was obtained from all participants, who received a financial compensation of 90 EUR for their involvement. The study was conducted in accordance with the Declaration of Helsinki (arXiv:2306.08477, Section 4.1); no institutional ethics committee name or protocol number is reported in the source deposit or preprint."
+  ],
+  "Version": "1.0.3",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }

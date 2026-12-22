@@ -1,7 +1,13 @@
-1.0.2 2026-12-06
-  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (0 of 327 entries are "not documented upstream") (enrich_events).
+1.0.3	2026-12-22
+  - corrected sub-29 event values and event Levels to the canonical 11-level mapping used across the dataset.
+  - updated dataset references, source version, ethics statement, and dataset version.
+  - expanded README structural, privacy-screening, and directory-layout documentation.
+  - generated the official CC-BY-4.0 LICENSE and added Git attributes for the neural report.
 
-1.0.1 2026-12-05
+1.0.2	2026-12-06
+  - events.json: column descriptions and Levels for event codes, documented in the source record and associated paper.
+
+1.0.1	2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
   - generated factual overview section from dataset metadata.
@@ -10,5 +16,5 @@
   - added factual at-a-glance summary.
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
-1.0.0 2026-12-05
+1.0.0	2026-12-05
   - NEMAR BIDS conversion of Manual, SAE L2 and SAE L3 driving on a test track: EEG, ERP, and self-report data (DOI 10.17632/yyndyf8wxb.1): recordings converted without altering the signals.
